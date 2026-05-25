@@ -6,7 +6,7 @@ Transforming People Operations through Advanced GenAI, Agentic Workflows & Strat
 ---
 
 ## 👤 Executive Profile
-Passionate about people, optimization, and high-growth technology ecosystems. I operate at the intersection of Advanced Generative AI, Strategic Talent Governance, and People Analytics. Currently leading organizational scale-up transformations as a **Chief People Officer in the FinTech sector** [cite: 25, 35] [cite_start]and shaping future business leaders as an **MBA Professor at USP**[cite: 25, 41].
+Passionate about people, optimization, and high-growth technology ecosystems. I operate at the intersection of Advanced Generative AI, Strategic Talent Governance, and People Analytics. Currently leading organizational scale-up transformations as a **Chief People Officer in the FinTech sector** and shaping future business leaders as an **MBA Professor at USP**.
 
 With extensive international experience building cultural frameworks across Agile Software Houses, Digital Marketplaces, and Tech Startups, I focus on engineering secure, data-driven, and unbiased agentic solutions to maximize performance and talent alignment at scale.
 
